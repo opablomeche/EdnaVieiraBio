@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Edna Vieira Joias — Grupo VIP</title>
+<meta name="description" content="Grupo VIP de clientes Edna Vieira Joias. Cupons exclusivos e lançamentos em primeira mão pelo WhatsApp." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400;1,9..144,500&family=Inter+Tight:wght@300;400;500;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;0,500&display=swap" rel="stylesheet">
+<style>
+  *,*::before,*::after{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  img{max-width:100%;display:block}
+
+  :root{
+    --bg:#081612;
+    --ink:#f4ecd6;
+    --muted:#a9b9b0;
+    --muted-2:#7a9085;
+    --gold:#e9c88a;
+    --gold-2:#f1d49a;
+    --gold-deep:#c9995b;
+    --emerald:#123524;
+    --emerald-2:#0a1e16;
+    --line:rgba(241,212,154,.18);
+  }
+
+  body{
+    font-family:"Inter Tight",system-ui,sans-serif;
+    color:var(--ink);
+    background:
+      radial-gradient(120% 70% at 50% 0%, rgba(30,80,58,.55), transparent 60%),
+      radial-gradient(80% 50% at 80% 110%, rgba(233,200,138,.14), transparent 60%),
+      var(--bg);
+    min-height:100svh;
+    position:relative;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  body::after{
+    content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;z-index:1;
+    background-image:repeating-linear-gradient(45deg, rgba(255,240,210,.035) 0 1px, transparent 1px 4px);
+  }
+
+  a{color:inherit}
+
+  /* =============== LAYOUT =============== */
+  .shell{
+    position:relative;z-index:2;
+    max-width:420px;margin:0 auto;padding:28px 22px 48px;
+  }
+
+  /* --- top bar --- */
+  .top{
+    display:flex;justify-content:space-between;align-items:center;padding:4px 4px 18px;
+    font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted-2);
+  }
+  .top .seal{color:var(--gold-2);display:inline-flex;align-items:center;gap:8px}
+  .top .seal::before{
+    content:"";width:12px;height:12px;border-radius:50%;
+    background:radial-gradient(circle at 35% 30%,#f7e3b8,#8a6a30 80%);
+    box-shadow:inset 0 0 0 1px rgba(0,0,0,.2);
+  }
+
+  /* --- profile --- */
+  .profile{text-align:center;padding:6px 0 18px}
+  .avatar{
+    width:104px;height:104px;border-radius:50%;margin:0 auto 16px;padding:3px;position:relative;
+    background:conic-gradient(from 210deg,#f7e0b4,#c9995b,#1a5a42,#4e8c73,#f7e0b4);
+    box-shadow:0 0 60px rgba(30,80,58,.55), 0 0 80px rgba(233,200,138,.2);
+  }
+  .avatar img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:2px solid var(--bg)}
+  .name{
+    font-family:"Fraunces",serif;font-weight:300;font-size:30px;line-height:1;color:var(--ink);
+    letter-spacing:-.02em;margin:0 0 5px;
+  }
+  .name em{font-style:italic;color:var(--gold)}
+  .handle{font-family:"DM Mono",monospace;font-size:11px;color:var(--muted);letter-spacing:.2em;margin:0 0 14px}
+  .bio{
+    font-family:"Fraunces",serif;font-weight:300;font-size:18px;line-height:1.4;letter-spacing:-.01em;color:#c9d2cc;
+    max-width:320px;margin:0 auto;
+  }
+  .bio em{font-style:italic;color:var(--gold-2);font-weight:400}
+  .chip{
+    display:inline-flex;align-items:center;gap:10px;margin-top:20px;
+    padding:11px 18px;border-radius:100px;
+    border:1px solid rgba(241,212,154,.28);
+    background:linear-gradient(180deg, rgba(30,80,58,.5), rgba(16,58,42,.2));
+    font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-2);
+  }
+  .chip .gem{
+    width:10px;height:10px;background:#4e8c73;
+    border:1px solid #a9d2c0;transform:rotate(45deg);box-shadow:0 0 10px rgba(78,140,115,.6);border-radius:2px;
+  }
+
+  /* --- hero card --- */
+  .hero{
+    position:relative;display:block;text-decoration:none;color:var(--ink);
+    border-radius:32px;overflow:hidden;margin:22px 0 16px;
+    background:
+      radial-gradient(100% 70% at 50% 0%, rgba(78,140,115,.3), transparent 70%),
+      radial-gradient(70% 60% at 50% 100%, rgba(233,200,138,.18), transparent 70%),
+      linear-gradient(180deg,var(--emerald) 0%,var(--emerald-2) 60%,#102a1e 100%);
+    box-shadow:
+      0 40px 70px -30px rgba(0,0,0,.75),
+      0 1px 0 rgba(241,212,154,.2) inset,
+      0 0 0 1px rgba(241,212,154,.18) inset;
+    transition:transform .25s ease, box-shadow .25s ease;
+  }
+  .hero:hover{transform:translateY(-2px);box-shadow:0 50px 80px -30px rgba(0,0,0,.85),0 1px 0 rgba(241,212,154,.25) inset,0 0 0 1px rgba(241,212,154,.28) inset}
+  .hero-top{
+    display:flex;justify-content:space-between;align-items:center;padding:20px 24px 6px;
+    font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);
+  }
+  .hero-gem{
+    width:120px;height:120px;margin:20px auto 8px;position:relative;
+  }
+  .hero-gem::after{
+    content:"";position:absolute;inset:-15%;border-radius:50%;
+    background:radial-gradient(circle, rgba(233,200,138,.32), transparent 65%);
+    pointer-events:none;
+  }
+  .hero-gem svg{width:100%;height:100%;display:block;position:relative;z-index:1}
+  .hero-body{padding:4px 26px 24px;text-align:center}
+  .kicker{
+    display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:100px;
+    background:rgba(233,200,138,.12);
+    font-family:"DM Mono",monospace;font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-2);
+    margin-bottom:18px;
+  }
+  .kicker::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--gold-2);box-shadow:0 0 8px var(--gold-2)}
+  .head{
+    font-family:"Fraunces",serif;font-weight:300;font-size:44px;line-height:.98;letter-spacing:-.025em;margin:0;color:var(--ink);
+  }
+  .head em{
+    font-style:italic;
+    background:linear-gradient(180deg,#f7e3b8 0%,#e9c88a 55%,#a8803d 100%);
+    -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;
+  }
+  .sub{
+    margin:20px auto 0;max-width:300px;
+    font-family:"Inter Tight",sans-serif;font-weight:400;font-size:14px;line-height:1.5;color:var(--muted);
+  }
+  .cta{
+    display:flex;justify-content:space-between;align-items:center;
+    margin:8px 16px 20px;padding:22px 24px;border-radius:100px;
+    background:linear-gradient(180deg,#fbeecc,#e9c88a 55%,#c9995b);
+    color:var(--bg);text-decoration:none;
+    font-family:"Inter Tight",sans-serif;font-weight:700;font-size:15px;letter-spacing:-.005em;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.5), 0 14px 28px -12px rgba(217,178,106,.55);
+    transition:transform .2s ease, box-shadow .2s ease;
+  }
+  .cta:hover{transform:translateY(-1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.6), 0 18px 34px -10px rgba(217,178,106,.65)}
+  .cta .wa{width:32px;height:32px;border-radius:50%;background:var(--bg);display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+  .cta .wa svg{width:17px;height:17px;fill:#25d366}
+
+  /* --- section label --- */
+  .section-label{
+    display:flex;align-items:center;gap:10px;margin:40px 0 16px;
+    font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted-2);
+  }
+  .section-label::after{content:"";flex:1;height:1px;background:linear-gradient(90deg, rgba(241,212,154,.3), transparent)}
+  .section-label b{color:var(--gold-2);font-weight:400}
+
+  /* --- benefits --- */
+  .bens{display:flex;flex-direction:column;gap:14px}
+  .ben{
+    display:grid;grid-template-columns:48px 1fr;gap:18px;align-items:center;
+    padding:20px 22px;border-radius:24px;
+    background:linear-gradient(180deg, rgba(30,80,58,.5), rgba(8,22,18,.65));
+    border:1px solid var(--line);
+    box-shadow:inset 0 1px 0 rgba(241,212,154,.1);
+  }
+  .ben .icn{
+    width:46px;height:46px;border-radius:50%;
+    background:radial-gradient(circle at 30% 25%,#f7e3b8,#8a6a30 80%);
+    box-shadow:inset 0 0 0 1px rgba(255,240,210,.3), 0 0 16px rgba(233,200,138,.22);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .ben .icn svg{width:20px;height:20px;fill:none;stroke:var(--bg);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+  .ben h3{margin:0 0 3px;font-family:"Inter Tight",sans-serif;font-weight:600;font-size:15px;letter-spacing:-.005em;color:var(--ink)}
+  .ben p{margin:0;font-family:"Inter Tight",sans-serif;font-size:13.5px;line-height:1.45;color:var(--muted)}
+
+  /* --- reinforce --- */
+  .reinf{
+    margin-top:44px;padding:34px 26px;text-align:center;border-radius:32px;position:relative;
+    background:
+      radial-gradient(70% 60% at 50% 0%, rgba(241,212,154,.16), transparent 60%),
+      linear-gradient(180deg,var(--emerald) 0%,var(--emerald-2) 100%);
+    border:1px solid rgba(241,212,154,.25);
+  }
+  .reinf .orn{font-family:"Fraunces",serif;font-style:italic;font-size:22px;color:var(--gold);opacity:.85;margin-bottom:8px;line-height:1}
+  .reinf h2{margin:0 0 20px;font-family:"Fraunces",serif;font-weight:300;font-size:30px;line-height:1.05;letter-spacing:-.02em;color:var(--ink)}
+  .reinf h2 em{font-style:italic;color:var(--gold-2)}
+  .reinf .cta{margin:0}
+
+  /* --- footer --- */
+  .foot{margin-top:40px;text-align:center}
+  .foot .socials{display:flex;justify-content:center;gap:10px;margin-bottom:16px;flex-wrap:wrap}
+  .foot a.s{
+    display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:100px;
+    border:1px solid rgba(241,212,154,.22);background:rgba(30,80,58,.3);
+    color:#c9d2cc;text-decoration:none;
+    font-family:"DM Mono",monospace;font-size:10px;letter-spacing:.22em;text-transform:uppercase;
+    transition:color .2s, border-color .2s;
+  }
+  .foot a.s:hover{color:var(--gold-2);border-color:var(--gold)}
+  .foot a.s svg{width:13px;height:13px;fill:currentColor}
+  .foot .sig{font-family:"Fraunces",serif;font-style:italic;font-weight:300;font-size:13px;color:var(--muted-2);margin:0}
+
+  /* =============== DESKTOP =============== */
+  @media (min-width: 820px){
+    .shell{
+      max-width:1160px;
+      padding:44px 48px 72px;
+      display:grid;
+      grid-template-columns: 1.05fr 1fr;
+      grid-template-areas:
+        "top      top"
+        "profile  hero"
+        "bens     hero"
+        "reinf    reinf"
+        "foot     foot";
+      column-gap:64px;
+      row-gap:28px;
+      align-items:start;
+    }
+    .top{grid-area:top;margin-bottom:4px;padding:0}
+    .profile{
+      grid-area:profile;text-align:left;padding:16px 0 0;
+      max-width:460px;
+    }
+    .avatar{margin:0 0 24px;width:120px;height:120px}
+    .name{font-size:64px;letter-spacing:-.025em;margin-bottom:8px}
+    .handle{margin-bottom:20px}
+    .bio{font-size:22px;line-height:1.35;margin:0;max-width:100%}
+    .chip{margin-top:26px}
+
+    .hero{
+      grid-area:hero;margin:0;align-self:stretch;
+      display:flex;flex-direction:column;justify-content:center;
+      border-radius:40px;min-height:640px;
+    }
+    .hero-top{padding:26px 32px 8px;font-size:11px}
+    .hero-gem{width:150px;height:150px;margin:24px auto 12px}
+    .hero-body{padding:8px 40px 24px}
+    .head{font-size:56px}
+    .sub{font-size:15px;max-width:360px}
+    .cta{margin:12px 24px 28px;padding:24px 28px;font-size:16px}
+
+    .section-label{grid-area:bens-label;display:none}
+
+    .bens{
+      grid-area:bens;
+      margin-top:-4px;
+      display:grid;grid-template-columns:1fr 1fr;gap:14px;
+      max-width:520px;
+    }
+    .ben{padding:22px 22px}
+    .ben h3{font-size:14px}
+    .ben p{font-size:12.5px}
+
+    .reinf{
+      grid-area:reinf;margin-top:24px;padding:48px 48px;
+      display:grid;grid-template-columns:1.2fr auto;gap:32px;align-items:center;text-align:left;
+    }
+    .reinf .orn{margin-bottom:10px}
+    .reinf h2{margin:0;font-size:40px}
+    .reinf .cta{margin:0;min-width:320px}
+
+    .foot{grid-area:foot;margin-top:32px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;border-top:1px solid rgba(241,212,154,.12);padding-top:24px}
+    .foot .socials{margin:0}
+    .foot .sig{font-size:14px}
+  }
+
+  @media (min-width: 1100px){
+    .shell{column-gap:88px;padding:56px 64px 88px}
+    .name{font-size:72px}
+    .head{font-size:64px}
+    .hero{min-height:700px;border-radius:44px}
+  }
+</style>
+</head>
+<body>
+
+<main class="shell">
+
+  <!-- TOP -->
+  <div class="top">
+    <span>Link in bio</span>
+    <span class="seal">Clube privado</span>
+  </div>
+
+  <!-- PROFILE -->
+  <section class="profile">
+    <div class="avatar"><img src="assets/edna-avatar.jpg" alt="Edna Vieira"></div>
+    <h1 class="name"><em>Edna</em> Vieira</h1>
+    <p class="handle">@ednavieirajoias</p>
+    <p class="bio">Semijoias que traduzem <em>elegância e autenticidade</em>. Peças para cada momento da sua vida.</p>
+    <span class="chip"><span class="gem"></span>Grupo VIP · Vagas abertas</span>
+  </section>
+
+  <!-- HERO -->
+  <a class="hero" href="#vip" target="_blank" rel="noopener">
+    <div class="hero-top">
+      <span>Vol. I</span>
+      <span>MMXXVI</span>
+    </div>
+    <div class="hero-gem">
+      <svg viewBox="-60 -60 120 120" aria-hidden="true">
+        <defs>
+          <linearGradient id="jg1" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#fbeecc"/>
+            <stop offset="1" stop-color="#8a6a30"/>
+          </linearGradient>
+          <linearGradient id="jg2" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#e9c88a"/>
+            <stop offset="1" stop-color="#5a4423"/>
+          </linearGradient>
+          <linearGradient id="jg3" x1="1" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#f7e0b4"/>
+            <stop offset="1" stop-color="#a8803d"/>
+          </linearGradient>
+        </defs>
+        <g stroke="#f7e0b4" stroke-width=".6" stroke-linejoin="round">
+          <polygon points="-40,-18 -18,-40 18,-40 40,-18 0,42" fill="url(#jg1)"/>
+          <polygon points="-40,-18 0,-12 18,-40" fill="url(#jg2)" opacity=".85"/>
+          <polygon points="40,-18 0,-12 -18,-40" fill="url(#jg3)" opacity=".8"/>
+          <polygon points="-40,-18 0,-12 0,42" fill="url(#jg2)" opacity=".6"/>
+          <polygon points="40,-18 0,-12 0,42" fill="url(#jg3)" opacity=".9"/>
+        </g>
+      </svg>
+    </div>
+    <div class="hero-body">
+      <span class="kicker">Convite pessoal</span>
+      <h2 class="head">Acesso <em>VIP</em><br>às peças antes<br>de todo mundo</h2>
+      <p class="sub">Cupons exclusivos e lançamentos em primeira mão — só para quem está no grupo.</p>
+    </div>
+    <div class="cta">
+      <span>Entrar pelo WhatsApp</span>
+      <span class="wa">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 00-8.5 15.2L2 22l5-1.4A10 10 0 1012 2zm5.2 14c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7a11.5 11.5 0 01-5.6-5c-.4-.7-.9-1.7-.9-2.5 0-.8.4-1.3.6-1.5a.8.8 0 01.6-.3h.4c.1 0 .3 0 .5.4l.7 1.7c.1.2.1.5 0 .7a3 3 0 01-.5.7c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2 1.2 1 2.2 1.3 2.5 1.5.3.1.5 0 .7-.1l.8-1c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.2.4.3.1.3 0 .7-.1 1.2z"/></svg>
+      </span>
+    </div>
+  </a>
+
+  <!-- BENEFITS -->
+  <section class="bens">
+    <div class="section-label" style="grid-column:1/-1"><b>§</b> Dentro do clube</div>
+    <div class="ben">
+      <div class="icn">
+        <svg viewBox="0 0 24 24"><path d="M4 8h16v8H4z"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></svg>
+      </div>
+      <div>
+        <h3>Cupom exclusivo</h3>
+        <p>Descontos que só quem está no grupo recebe.</p>
+      </div>
+    </div>
+    <div class="ben">
+      <div class="icn">
+        <svg viewBox="0 0 24 24"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 15.8 7.1 18.2l.9-5.5L4 8.8 9.5 8 12 3z"/></svg>
+      </div>
+      <div>
+        <h3>Acesso antecipado</h3>
+        <p>Lançamentos antes do site e do Instagram.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- REINFORCE -->
+  <section class="reinf">
+    <div>
+      <div class="orn">✦</div>
+      <h2>Sua vaga está <em>à espera</em></h2>
+    </div>
+    <a class="cta" href="#vip" target="_blank" rel="noopener">
+      <span>Entrar no grupo agora</span>
+      <span class="wa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 00-8.5 15.2L2 22l5-1.4A10 10 0 1012 2zm5.2 14c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .2-3.3-.7a11.5 11.5 0 01-5.6-5c-.4-.7-.9-1.7-.9-2.5 0-.8.4-1.3.6-1.5a.8.8 0 01.6-.3h.4c.1 0 .3 0 .5.4l.7 1.7c.1.2.1.5 0 .7a3 3 0 01-.5.7c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2 1.2 1 2.2 1.3 2.5 1.5.3.1.5 0 .7-.1l.8-1c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.2.4.3.1.3 0 .7-.1 1.2z"/></svg></span>
+    </a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="foot">
+    <div class="socials">
+      <a class="s" href="https://www.instagram.com/ednavieirajoias/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm5 5.5A4.5 4.5 0 1016.5 12 4.5 4.5 0 0012 7.5zm0 2A2.5 2.5 0 1114.5 12 2.5 2.5 0 0112 9.5zm5-3.2a1.1 1.1 0 101.1 1.1A1.1 1.1 0 0017 6.3z"/></svg>
+        Instagram
+      </a>
+      <a class="s" href="https://www.ednavieirajoias.com.br/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm6.9 9h-3.2a16.7 16.7 0 00-1.3-5.6A8 8 0 0118.9 11zM12 4c.9 0 2.1 2.4 2.5 7h-5C9.9 6.4 11.1 4 12 4zM4.6 13h3.2a17 17 0 001.3 5.6A8 8 0 014.6 13zM7.8 11H4.6a8 8 0 014.5-5.6A16.7 16.7 0 007.8 11zm1.7 2h5c-.4 4.6-1.6 7-2.5 7s-2.1-2.4-2.5-7zm5.4 5.6A17 17 0 0016.2 13h3.2a8 8 0 01-4.5 5.6z"/></svg>
+        Site
+      </a>
+    </div>
+    <p class="sig">Edna Vieira Joias · MMXXVI</p>
+  </footer>
+
+</main>
+
+<script>
+(function(){
+  var WA = "https://l.instagram.com/?u=https%3A%2F%2Fchat.whatsapp.com%2FBYq6WAK46XSDqEeKW0pLBb%3Fmode%3Dac_t%26utm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio%26fbclid%3DPAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnNEY7FD59uxi8q1C3U4Si2_ud46w-dcHiUVB8NsWBZ9AKbpVcardmC49rPEc_aem_jOM90mNcuuncAmI27LD0eA&e=AT4i_0kDoo8_2JAOdJAQjy_oyvsMCa7v637OfSQujr_7TjJpsTJdS9oGEEBtipYv8kHW2Vk9YNvVq79WUtymndEOWS0jYRqG9qFVM0KqCnyhaeRrmzqrvcV0Kg";
+  document.querySelectorAll('a[href="#vip"]').forEach(function(a){ a.href = WA; a.target="_blank"; a.rel="noopener"; });
+})();
+</script>
+
+</body>
+</html>
